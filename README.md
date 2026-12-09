@@ -12,7 +12,7 @@
   <strong>Weekly Ideas. Practical Knowledge. Deeper Learning.</strong>
 </p>
 
-<p align="center">
+<p align="center"> 
   <a href="https://www.youtube.com/@ThinkHubbydaksh">
     <img src="https://img.shields.io/badge/YouTube-ThinkHub-red?style=for-the-badge&logo=youtube&logoColor=white">
   </a>
